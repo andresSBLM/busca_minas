@@ -84,3 +84,51 @@ div p {
 .ocho {
     color: black;
 }
+
+#marcadores {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 10px;
+    font-size: 2rem;
+    background-color: rgba(128, 128, 128, 0.351);
+}
+
+#puntos {
+    background-color: rgba(0, 128, 0, 0.352);
+    font-weight: bold;
+    color: white;
+    padding: 0 20px 0 20px;
+    border-radius: 20px;
+}
+
+#restantes {
+    background-color: rgba(255, 217, 0, 0.352);
+    font-weight: bold;
+    color: white;
+    padding: 0 20px 0 20px;
+    border-radius: 20px;
+}
+
+#minas {
+    background-color: rgba(255, 0, 0, 0.352);
+    font-weight: bold;
+    color: white;
+    padding: 0 20px 0 20px;
+    border-radius: 20px;
+}
+
+#reiniciar {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: green;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    font-size: 2rem;
+}
+
+a#reiniciar {
+    text-decoration: none;
+    color: white;
+}
